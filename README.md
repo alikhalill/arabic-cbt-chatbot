@@ -50,7 +50,8 @@ Arabic CBT-style conversations. Each row is a multi-turn dialogue (turns separat
 
 The **same** test examples are used for every model, with no tokenizer-based filtering, so the comparison stays fair. No train or validation conversation exceeded the 2,048-token limit.
 
-Data source: _[add dataset name / link / license here]_
+Data source: _[Dataset Name: Arabic Mental Health Dataset (https://doi.org/10.5281/zenodo.20568736)
+Link: https://doi.org/10.5281/zenodo.20568736 (hosted on Zenodo (https://www.google.com/search?q=https%3A%2F%2Fzenodo.org%2F))]_
 
 ---
 
