@@ -10,8 +10,6 @@ An Arabic chatbot that offers supportive conversations in the style of **Cogniti
 | **Qwen2.5-7B-Instruct** | `unsloth/Qwen2.5-7B-Instruct` | 28 | 3,584 | 28 / 4 |
 | **Qwen3-8B** | `unsloth/Qwen3-8B` (thinking mode off) | 36 | 4,096 | 32 / 8 |
 
-> ⚠️ **This is a university research project, not a medical device.** It is not a replacement for a therapist, and it must not be used as the only support for anyone in crisis. See [Limitations](#limitations).
-
 ---
 
 ## Team
